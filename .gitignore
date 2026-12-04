@@ -1,0 +1,24 @@
+# Secrets and local-only Claude Code state: never commit
+.credentials.json
+*.credentials*
+.env
+.env.*
+settings.local.json
+**/settings.local.json
+history.jsonl
+projects/
+memory/
+sessions/
+session-env/
+shell-snapshots/
+file-history/
+paste-cache/
+
+# Review outputs (may contain project/company findings)
+.ai-reviews/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
